@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+    <body>
+    <script>
+        let traffic_light = prompt('Enter a traffic light color');
+        console.log(traffic_light);
+
+        if (traffic_light == 'green' || traffic_light == 'Green' || traffic_light == 'GREEN'){
+            document.write('<h1> Start Driving the Car.</h1>');
+        }else if(traffic_light == 'red' || traffic_light == 'Red' || traffic_light == 'RED'){
+            document.write('<h1> Stop the Car.</h1>');
+        }else if(traffic_light == 'yellow' || traffic_light == 'Yellow' || traffic_light == 'YELLOW'){
+            document.write('<h1> Get Ready to Stop the Car.</h1>');
+        }else{
+            document.write('<h1> Invalid Traffic Light Color.</h1>');
+        }
+    </script>
+    </body>
+</html>
